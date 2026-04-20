@@ -1,0 +1,104 @@
+[
+    {
+        "id": "b9a033e63fa51510",
+        "type": "tab",
+        "label": "Exercise 3",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "aa4c98ecc34cbefe",
+        "type": "http in",
+        "z": "b9a033e63fa51510",
+        "name": "",
+        "url": "/api/sensor/:id",
+        "method": "get",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 190,
+        "y": 220,
+        "wires": [
+            [
+                "e0774f28097e748b",
+                "84726e8edeee13c9"
+            ]
+        ]
+    },
+    {
+        "id": "e0774f28097e748b",
+        "type": "debug",
+        "z": "b9a033e63fa51510",
+        "name": "debug 3",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 400,
+        "y": 180,
+        "wires": []
+    },
+    {
+        "id": "84726e8edeee13c9",
+        "type": "http response",
+        "z": "b9a033e63fa51510",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 390,
+        "y": 240,
+        "wires": []
+    },
+    {
+        "id": "71a6fb6b81cf6742",
+        "type": "http in",
+        "z": "b9a033e63fa51510",
+        "name": "",
+        "url": "/api/secure-data",
+        "method": "post",
+        "upload": false,
+        "skipBodyParsing": false,
+        "swaggerDoc": "",
+        "x": 260,
+        "y": 460,
+        "wires": [
+            [
+                "b28e06454bf146d8",
+                "b7e12e192d94df73"
+            ]
+        ]
+    },
+    {
+        "id": "b28e06454bf146d8",
+        "type": "debug",
+        "z": "b9a033e63fa51510",
+        "name": "debug 4",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 460,
+        "y": 420,
+        "wires": []
+    },
+    {
+        "id": "b7e12e192d94df73",
+        "type": "http response",
+        "z": "b9a033e63fa51510",
+        "name": "",
+        "statusCode": "",
+        "headers": {},
+        "x": 450,
+        "y": 480,
+        "wires": []
+    }
+]
